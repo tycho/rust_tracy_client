@@ -709,3 +709,6 @@ extern "C" {
 extern "C" {
     pub fn ___tracy_end_sampling_profiler();
 }
+extern "C" {
+    pub fn ___tracy_get_time() -> i64;
+}
